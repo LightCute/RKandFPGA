@@ -1,0 +1,468 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1544</width>
+    <height>992</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>1400</width>
+    <height>900</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true"/>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="minimumSize">
+    <size>
+     <width>1400</width>
+     <height>900</height>
+    </size>
+   </property>
+   <widget class="QWidget" name="gridLayoutWidget">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>510</y>
+      <width>165</width>
+      <height>71</height>
+     </rect>
+    </property>
+    <layout class="QGridLayout" name="gridLayout">
+     <item row="0" column="0">
+      <widget class="QLabel" name="framecount">
+       <property name="text">
+        <string>帧率（fps):）</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="0">
+      <widget class="QLabel" name="label_9">
+       <property name="text">
+        <string>总帧数:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="1">
+      <widget class="QLabel" name="total_frame">
+       <property name="text">
+        <string>TextLabel</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QLabel" name="frame">
+       <property name="text">
+        <string>TextLabel</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </widget>
+   <widget class="QPushButton" name="uart4_Bt">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>780</y>
+      <width>81</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>uart4</string>
+    </property>
+   </widget>
+   <widget class="QSlider" name="binary">
+    <property name="geometry">
+     <rect>
+      <x>310</x>
+      <y>730</y>
+      <width>311</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="maximum">
+     <number>255</number>
+    </property>
+    <property name="orientation">
+     <enum>Qt::Horizontal</enum>
+    </property>
+   </widget>
+   <widget class="QLabel" name="display_binary">
+    <property name="geometry">
+     <rect>
+      <x>320</x>
+      <y>690</y>
+      <width>261</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>displayB</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="gray_Button">
+    <property name="geometry">
+     <rect>
+      <x>220</x>
+      <y>840</y>
+      <width>101</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>gray</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="binary_button">
+    <property name="geometry">
+     <rect>
+      <x>330</x>
+      <y>840</y>
+      <width>111</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>binary</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="shape_button">
+    <property name="geometry">
+     <rect>
+      <x>450</x>
+      <y>840</y>
+      <width>111</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>shape_dtct</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="source_button">
+    <property name="geometry">
+     <rect>
+      <x>100</x>
+      <y>840</y>
+      <width>101</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>source</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="Label">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>30</y>
+      <width>711</width>
+      <height>501</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Display1</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="img_display2">
+    <property name="geometry">
+     <rect>
+      <x>760</x>
+      <y>20</y>
+      <width>771</width>
+      <height>511</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Display2</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="save_video">
+    <property name="geometry">
+     <rect>
+      <x>140</x>
+      <y>730</y>
+      <width>107</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>save_video</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="save">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>730</y>
+      <width>107</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>保存图片</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="connect">
+    <property name="geometry">
+     <rect>
+      <x>130</x>
+      <y>690</y>
+      <width>107</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>采集视频</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="Key1">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>690</y>
+      <width>107</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>打开</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="dma_len">
+    <property name="geometry">
+     <rect>
+      <x>1180</x>
+      <y>910</y>
+      <width>107</width>
+      <height>25</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_7">
+    <property name="geometry">
+     <rect>
+      <x>1180</x>
+      <y>890</y>
+      <width>107</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>DMA_Len</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_4">
+    <property name="geometry">
+     <rect>
+      <x>1300</x>
+      <y>890</y>
+      <width>107</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Max Payload</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="RemPort">
+    <property name="geometry">
+     <rect>
+      <x>1300</x>
+      <y>910</y>
+      <width>107</width>
+      <height>25</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="RemAddress">
+    <property name="geometry">
+     <rect>
+      <x>1420</x>
+      <y>910</y>
+      <width>107</width>
+      <height>25</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_3">
+    <property name="geometry">
+     <rect>
+      <x>1420</x>
+      <y>890</y>
+      <width>107</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Lane Width</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="HostPort">
+    <property name="geometry">
+     <rect>
+      <x>1300</x>
+      <y>850</y>
+      <width>107</width>
+      <height>25</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_2">
+    <property name="geometry">
+     <rect>
+      <x>1310</x>
+      <y>830</y>
+      <width>107</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Link Speed</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="HostAddress">
+    <property name="geometry">
+     <rect>
+      <x>1180</x>
+      <y>850</y>
+      <width>107</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>1180</x>
+      <y>820</y>
+      <width>107</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Vender ID</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_5">
+    <property name="geometry">
+     <rect>
+      <x>1190</x>
+      <y>790</y>
+      <width>67</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>pcie</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="Drive_pcie">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>630</y>
+      <width>201</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Drive_pcie</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="feature_Button">
+    <property name="geometry">
+     <rect>
+      <x>580</x>
+      <y>840</y>
+      <width>101</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>feature</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="color_Buttoin">
+    <property name="geometry">
+     <rect>
+      <x>100</x>
+      <y>890</y>
+      <width>101</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Color</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="overall_Button">
+    <property name="geometry">
+     <rect>
+      <x>220</x>
+      <y>890</y>
+      <width>101</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Overall</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton">
+    <property name="geometry">
+     <rect>
+      <x>450</x>
+      <y>890</y>
+      <width>111</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>yolo</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="yolo_init">
+    <property name="geometry">
+     <rect>
+      <x>330</x>
+      <y>890</y>
+      <width>111</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>yolo_init</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1544</width>
+     <height>28</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
